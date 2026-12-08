@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://www.groovesheet.net"><img src="assets/banner.png" alt="GrooveSheet audio plugin" width="100%"></a>
+</p>
+
 # GrooveSheet plugin downloads
 
 Downloads for the [GrooveSheet](https://www.groovesheet.net) audio plugin: record a track or drop in a song, and
